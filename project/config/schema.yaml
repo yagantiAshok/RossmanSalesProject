@@ -1,0 +1,30 @@
+
+
+training_schema:
+  Store: int64
+  DayOfWeek: int64
+  Date: object
+  Customers: int64
+  Open: int64
+  Promo: int64
+  StateHoliday: int64
+  SchoolHoliday: int64
+
+numerical_features:
+  - Store
+  - DayOfWeek
+  - Customers
+  - Open
+  - Promo
+  - StateHoliday
+  - SchoolHoliday
+  - year
+  - month
+  - date
+
+target_column:
+  column:  Sales
+  
+date_column:
+  column: Date
+

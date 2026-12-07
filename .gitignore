@@ -1,0 +1,9 @@
+
+
+practice_venv/
+.env
+__pycache__/
+*.py[cod]
+stream_app.py
+Artifcat/
+notebook/

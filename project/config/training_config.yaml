@@ -1,0 +1,9 @@
+
+
+
+ConfigDetails:
+  DataIngestionConfig: DataIngestionConfig
+  DataValidationConfig: DataValidationConfig
+  DataTranformationConfig: DataTranformationConfig
+  ModelTrainingConfig: ModelTrainingConfig
+  ModelEvaluationConfig: ModelEvaluationConfig

@@ -1,0 +1,14 @@
+
+
+Artifcat/
+LOGGER/
+notebook/
+practice_venv/
+.gitignore
+app.py
+practice.py
+__pycache__/
+*.py[cod]
+.env
+stream_app.py
+templates.py

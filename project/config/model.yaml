@@ -1,0 +1,19 @@
+
+
+
+ModelName:
+  LinearRegression: 
+    name: LinearRegression
+    params:
+      fit_intercept: True
+      positive: False
+  DecisionTreeRegressor:
+    name:  DecisionTreeRegressor
+    params:
+      min_samples_split: 3
+      min_samples_leaf: 3
+      
+      
+
+      
+      
